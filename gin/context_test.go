@@ -26,10 +26,10 @@ import (
 	"testing"
 	"time"
 
+	"github.com/Wiiiiill/go-web/binding"
+	"github.com/Wiiiiill/go-web/codec/json"
+	testdata "github.com/Wiiiiill/go-web/testdata/protoexample"
 	"github.com/gin-contrib/sse"
-	"github.com/gin-gonic/gin/binding"
-	"github.com/gin-gonic/gin/codec/json"
-	testdata "github.com/gin-gonic/gin/testdata/protoexample"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 	"google.golang.org/protobuf/proto"
